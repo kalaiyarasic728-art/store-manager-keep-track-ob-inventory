@@ -1,1 +1,1 @@
-# store-manager-keep-track-ob-inventory
+# store-manager-keep-track-of-inventory
